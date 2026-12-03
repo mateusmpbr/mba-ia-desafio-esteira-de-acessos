@@ -25,12 +25,12 @@ DB_AUDITORIA = DIR_VAR / "esteira-auditoria.db"
 NOME_APP = "esteira_acessos"
 USUARIO_RH = "rh"
 
-SISTEMAS_URL = os.environ.get("NIMBUS_SISTEMAS_URL", "http://localhost:8100").rstrip("/")
-DIRETORIO_MCP_URL = os.environ.get("NIMBUS_DIRETORIO_URL", "http://localhost:8765/mcp")
+SISTEMAS_URL = (os.environ.get("NIMBUS_SISTEMAS_URL") or "http://localhost:8100").rstrip("/")
+DIRETORIO_MCP_URL = os.environ.get("NIMBUS_DIRETORIO_URL") or "http://localhost:8765/mcp"
 
 MODELO = os.environ.get("ESTEIRA_MODELO") or "gemini-3.5-flash"
 
-API_HOST = os.environ.get("ESTEIRA_HOST", "127.0.0.1")
-API_PORTA = int(os.environ.get("ESTEIRA_PORTA", "8000"))
+API_HOST = os.environ.get("ESTEIRA_HOST") or "127.0.0.1"
+API_PORTA = int(os.environ.get("ESTEIRA_PORTA") or "8000")
 
 DOMINIO_EMAIL = "nimbus.dev"
